@@ -1,0 +1,8 @@
+public interface PortalOperations {
+
+    void displayDoctors();
+
+    void bookAppointment(Patient patient);
+
+    void cancelAppointment(Patient patient);
+}
