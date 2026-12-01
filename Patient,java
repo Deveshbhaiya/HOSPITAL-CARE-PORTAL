@@ -1,0 +1,45 @@
+public class Patient {
+
+    private static int nextId = 1001;
+
+    private final int id;
+    private final String name;
+    private final String age;
+    private final String gender;
+    private final String phone;
+
+    public Patient(String name, String age, String gender, String phone) {
+        this.id = nextId++;
+        this.name = name;
+        this.age = age;
+        this.gender = gender;
+        this.phone = phone;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getAge() {
+        return age;
+    }
+
+    public String getGender() {
+        return gender;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void display() {
+        System.out.printf(
+            "ID: %d | %s | Age: %s | Gender: %s | Phone: %s%n",
+            id, name, age, gender, phone
+        );
+    }
+}
